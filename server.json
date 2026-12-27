@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aismond/aismond-mcp",
+  "title": "AISMOND Exposure Management",
+  "description": "Exposure management, Shadow RMM/KEV/EOL app vetting, CVE advisories, and active IP verification.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.aismond.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.aismond.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.aismond.com/api/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "AISMOND MCP token (mint free 24h sandbox asmd_sbx_ via POST https://api.aismond.com/api/mcp/tokens/sandbox or create asmd_live_ in Pro+ Settings)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/mirceamitu/aismond-mcp",
+    "source": "github"
+  }
+}
