@@ -2,16 +2,18 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aismond/aismond-mcp",
   "title": "AISMOND Exposure Management",
-  "description": "Exposure management, Shadow RMM/KEV/EOL app vetting, CVE advisories, and active IP verification.",
-  "version": "1.0.0",
+  "description": "Cybersecurity & attack surface MCP: OSINT app vetting, CISA KEV advisories, and active port scans.",
+  "version": "1.0.1",
   "websiteUrl": "https://www.aismond.com/mcp",
+  "repository": {
+    "url": "https://github.com/aismond-security/aismond-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://www.aismond.com/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
+      "sizes": ["any"]
     }
   ],
   "remotes": [
@@ -21,15 +23,11 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "AISMOND MCP token (mint free 24h sandbox asmd_sbx_ via POST https://api.aismond.com/api/mcp/tokens/sandbox or create asmd_live_ in Pro+ Settings)",
-          "isRequired": true,
+          "description": "AISMOND MCP token (optional when using OAuth 2.1; mint free 24h sandbox asmd_sbx_ via POST https://api.aismond.com/api/mcp/tokens/sandbox or create asmd_live_ in Pro+ Settings)",
+          "isRequired": false,
           "isSecret": true
         }
       ]
     }
-  ],
-  "repository": {
-    "url": "https://github.com/aismond-security/aismond-mcp",
-    "source": "github"
-  }
+  ]
 }

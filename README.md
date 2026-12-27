@@ -3,6 +3,8 @@
 Cybersecurity and External Attack Surface Management (EASM) remote MCP server combining OSINT threat intelligence, active port scanning, CVE disproof, and Shadow RMM/AI app vetting across 8 deterministic tools.
 
 [![AISMOND MCP connector](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_AISMOND_MCP-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=aismond&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.aismond.com%2Fapi%2Fmcp%22%7D)
+[![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_AISMOND_MCP-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=aismond&quality=insiders&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.aismond.com%2Fapi%2Fmcp%22%7D)
 ![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.aismond%2Faismond--mcp-0034eb)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
@@ -29,7 +31,20 @@ curl -sS -X POST https://api.aismond.com/api/mcp \
 
 ## Client Configuration (`mcpServers`)
 
-Works with Claude Code, Claude Desktop, Cursor, VS Code, GitHub Copilot, Cline, Windsurf, OpenClaw, and Hermes:
+### VS Code & GitHub Copilot Agent Mode (`.vscode/mcp.json`, uses OAuth 2.1 automatically)
+
+```json
+{
+  "servers": {
+    "aismond": {
+      "type": "http",
+      "url": "https://api.aismond.com/api/mcp"
+    }
+  }
+}
+```
+
+### Claude Code, Claude Desktop, Cursor, Cline, Windsurf, OpenClaw, and Hermes
 
 ```json
 {
