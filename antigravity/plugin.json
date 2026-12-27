@@ -1,0 +1,18 @@
+{
+  "name": "aismond-mcp",
+  "displayName": "AISMOND Exposure Management",
+  "version": "1.0.2",
+  "description": "Cybersecurity and external attack surface management (EASM) MCP server for OSINT app vetting, CISA KEV advisories, AI identity auditing, and non-destructive EU-hosted port verification.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "AISMOND",
+    "url": "https://www.aismond.com"
+  },
+  "homepage": "https://www.aismond.com/mcp",
+  "repository": "https://github.com/aismond-security/aismond-mcp",
+  "suggestedPrompts": [
+    "Vet AnyDesk for Shadow RMM risk, CISA KEV exposure, and containment commands.",
+    "Check CVE-2024-6387 advisory details, affected ports, and remediation guidance.",
+    "List my highest-risk companies and recent attack surface changes over the last 7 days."
+  ]
+}

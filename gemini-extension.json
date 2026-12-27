@@ -1,0 +1,12 @@
+{
+  "name": "aismond-mcp",
+  "version": "1.0.2",
+  "description": "Cybersecurity and external attack surface management (EASM) MCP server: OSINT app vetting, CISA KEV advisories, AI identity auditing, and non-destructive port verification.",
+  "contextFileName": "SKILL.md",
+  "mcpServers": {
+    "aismond": {
+      "httpUrl": "https://api.aismond.com/api/mcp",
+      "description": "AISMOND Exposure Management remote MCP server (OAuth 2.1 + PKCE, Bearer token, or free 24h sandbox key)."
+    }
+  }
+}

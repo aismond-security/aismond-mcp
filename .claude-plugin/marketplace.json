@@ -1,0 +1,35 @@
+{
+  "name": "aismond-security",
+  "owner": {
+    "name": "AISMOND",
+    "url": "https://www.aismond.com"
+  },
+  "metadata": {
+    "description": "Official AISMOND cybersecurity and external attack surface management MCP plugins.",
+    "version": "1.0.2"
+  },
+  "plugins": [
+    {
+      "name": "aismond-mcp",
+      "source": "./",
+      "description": "Cybersecurity and external attack surface management (EASM) remote MCP server: OSINT app vetting, CISA KEV advisories, fleet exposure, AI identity auditing, and non-destructive port verification.",
+      "version": "1.0.2",
+      "author": {
+        "name": "AISMOND",
+        "url": "https://www.aismond.com"
+      },
+      "homepage": "https://www.aismond.com/mcp",
+      "repository": "https://github.com/aismond-security/aismond-mcp",
+      "license": "MIT",
+      "keywords": [
+        "cybersecurity",
+        "attack-surface",
+        "osint",
+        "port-scan",
+        "cve",
+        "cisa-kev",
+        "mcp"
+      ]
+    }
+  ]
+}

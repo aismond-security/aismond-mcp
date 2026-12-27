@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "aismond-mcp": {
+      "serverUrl": "https://api.aismond.com/api/mcp"
+    }
+  }
+}

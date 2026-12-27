@@ -29,6 +29,37 @@ curl -sS -X POST https://api.aismond.com/api/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"aismond_vet_app","arguments":{"app_name":"AnyDesk"}}}'
 ```
 
+## Install on Agentic Platforms
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/aismond-security/aismond-mcp
+```
+
+### Claude Code (Plugin Marketplace)
+
+```bash
+claude plugin marketplace add aismond-security/aismond-mcp
+claude plugin install aismond-mcp@aismond-security
+```
+
+### Google Antigravity
+
+Install the bundled plugin from the `antigravity/` directory:
+
+```bash
+agy plugin install https://github.com/aismond-security/aismond-mcp/tree/main/antigravity
+```
+
+### OpenAI ChatGPT & Dots
+
+Inherits from the AISMOND Exposure Management listing in the ChatGPT Plugin Directory (or add `https://api.aismond.com/api/mcp` as a custom MCP server with OAuth 2.1 DCR).
+
+### Claude Duet, Grok Bot & Meta Muse
+
+Connect `https://api.aismond.com/api/mcp` as a custom remote MCP connector using OAuth 2.1 + PKCE (`S256`, Dynamic Client Registration enabled) or a Bearer token (`asmd_sbx_*` free 24h sandbox key or `asmd_live_*` Pro+ key).
+
 ## Client Configuration (`mcpServers`)
 
 ### VS Code & GitHub Copilot Agent Mode (`.vscode/mcp.json`, uses OAuth 2.1 automatically)
