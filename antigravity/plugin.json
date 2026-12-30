@@ -1,7 +1,7 @@
 {
   "name": "aismond-mcp",
   "displayName": "AISMOND Exposure Management",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Cybersecurity and external attack surface management (EASM) MCP server for OSINT app vetting, CISA KEV advisories, AI identity auditing, and non-destructive EU-hosted port verification.",
   "logo": "assets/logo.png",
   "author": {

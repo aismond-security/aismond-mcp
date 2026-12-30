@@ -1,6 +1,6 @@
 # AISMOND Exposure Management MCP
 
-Cybersecurity and External Attack Surface Management (EASM) remote MCP server combining OSINT threat intelligence, active port scanning, CVE disproof, and Shadow RMM/AI app vetting across 8 deterministic tools.
+Cybersecurity and External Attack Surface Management (EASM) remote MCP server combining OSINT threat intelligence, active port scanning, CVE disproof, composite device/identity posture, CAASM coverage gaps, compliance readiness, and Shadow RMM/AI app vetting across 14 deterministic tools and 4 SOC playbook prompts.
 
 [![AISMOND MCP connector](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aismond/aismond-mcp)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_AISMOND_MCP-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=aismond&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.aismond.com%2Fapi%2Fmcp%22%7D)
@@ -97,18 +97,31 @@ Connect `https://api.aismond.com/api/mcp` as a custom remote MCP connector using
 - **Authorization Server Metadata (RFC 8414):** `https://api.aismond.com/.well-known/oauth-authorization-server`
 - **Dynamic Client Registration (RFC 7591):** `https://api.aismond.com/api/mcp/oauth/register`
 
-## Available Tools (8)
+## Available Tools (14)
 
 | Tool | Title | Mode | Tier | Purpose |
 | --- | --- | --- | --- | --- |
 | `aismond_vet_app` | Vet Software Application | Read-only · Idempotent | Free Sandbox & Pro+ | OSINT risk score (0–100), Shadow RMM/KEV/EOL detection, and silent WinGet/PowerShell containment commands. |
 | `aismond_check_cve_advisory` | Check CVE Advisory | Read-only · Idempotent | Free Sandbox & Pro+ | CVE advisory metadata, CISA KEV status, affected default ports, severity, and remediation guidance. |
 | `aismond_list_companies` | List Scoped Companies | Read-only · Idempotent | Pro+ | List scoped companies with device, public IP, cybersecurity risk score, and exposed port metrics. |
-| `aismond_get_exposure_summary` | Get Company Exposure Summary | Read-only · Idempotent | Pro+ | External attack surface summary, active port scan results, live-open ports, and EOL/KEV app counts. |
+| `aismond_get_exposure_summary` | Get Company Exposure Summary | Read-only · Idempotent | Pro+ | External attack surface summary, perimeter OS fingerprints, live-open ports, composite device risk metrics, and EOL/KEV/Shadow RMM/banned app counts. |
 | `aismond_get_recent_risks` | Get Recent Exposure Risks | Read-only · Idempotent | Pro+ | Newly opened ports, newly first-seen risky IPs, and newly surfaced risky apps (last 1–30 days). |
-| `aismond_check_cve_impact` | Check Fleet CVE Impact | Read-only · Idempotent | Pro+ | Multi-tenant CVE blast radius across companies, public IPs, authorized ranges, and installed apps. |
-| `aismond_audit_identities` | Audit Non-Human & AI Identities | Read-only · Idempotent | Pro+ | Audit non-human and AI agent cybersecurity identities across the scoped tenant. |
+| `aismond_check_cve_impact` | Check Fleet CVE Impact | Read-only · Idempotent | Pro+ | Multi-tenant CVE blast radius across companies, public IPs, authorized ranges, and installed apps (stored results only; optional disproven proof). |
+| `aismond_audit_identities` | Audit Human & AI Identities | Read-only · Idempotent | Pro+ | Audit human Entra ID users and non-human/AI agent cybersecurity identities with threat intel filters across the scoped tenant. |
 | `aismond_trigger_verification` | Trigger Active IP Verification | Non-destructive | Pro+ | Queue non-destructive active port scan and CVE verification using dedicated EU cloud scanners for owned IPs. |
+| `aismond_list_advisories` | List Tracked CVE Advisories | Read-only · Idempotent | Pro+ | List tracked CVE and CISA KEV advisories with live fleet impact counts (defaults to affected items only). |
+| `aismond_get_device_posture` | Get Device Risk Posture | Read-only · Idempotent | Pro+ | Ranked risky devices list or single-device dossier (composite risk, direct vs shared gateway/NAT exposure, OS metadata, geo/impossible travel, risky apps). |
+| `aismond_list_fleet_apps` | List Fleet Applications | Read-only · Idempotent | Pro+ | Fleet-wide installed apps filtered by Shadow RMM, CISA KEV, banned policy, EOL/outdated, or category with WinGet upgrade commands. |
+| `aismond_get_identity_detail` | Get Identity Detail & Activity | Read-only · Idempotent | Pro+ | Deep human or AI identity posture, correlated devices, consented OAuth apps, and cached sign-in/directory audit activity. |
+| `aismond_get_coverage_gaps` | Get Asset Coverage Gaps & Sensor Health | Read-only · Idempotent | Pro+ | Asset monitoring blind spots (missing agent, EDR, MDM, or RMM) plus sanitized connector sync health. |
+| `aismond_get_compliance_readiness` | Get PQC & NSPM-19 Readiness | Read-only · Idempotent | Pro+ | Stored March 2027 Chrome TLS / PQC readiness findings and opt-in NSPM-19 IT/OT/Hybrid posture snapshots. |
+
+## SOC Playbook Prompts (4)
+
+- `msp_morning_triage` (`company_id?`, `days?`)
+- `kev_zero_day_response` (`cve_id`, `company_id?`)
+- `device_compromise_investigation` (`device_id`)
+- `identity_takeover_triage` (`company_id?`)
 
 ## Install as an Agent Skill
 

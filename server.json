@@ -3,7 +3,7 @@
   "name": "com.aismond/aismond-mcp",
   "title": "AISMOND Exposure Management",
   "description": "Cybersecurity & attack surface MCP: OSINT app vetting, CISA KEV advisories, and active port scans.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://www.aismond.com/mcp",
   "repository": {
     "url": "https://github.com/aismond-security/aismond-mcp",

@@ -16,7 +16,7 @@ agy plugin install https://github.com/aismond-security/aismond-mcp/tree/main/ant
 ## Authentication Options
 
 - **Free 24h Sandbox (no signup):** Mint a sandbox token via `POST https://api.aismond.com/api/mcp/tokens/sandbox` or select the sandbox option on the OAuth consent screen to call `aismond_vet_app` and `aismond_check_cve_advisory`.
-- **Pro+ Account Token:** Generate a scoped `asmd_live_*` token at `https://app.aismond.com/settings` (or authenticate via OAuth 2.1) to unlock all 8 tools.
+- **Pro+ Account Token:** Generate a scoped `asmd_live_*` token at `https://app.aismond.com/settings` (or authenticate via OAuth 2.1) to unlock all 14 tools and 4 SOC playbook prompts.
 
 ## Links
 

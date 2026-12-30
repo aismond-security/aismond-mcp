@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aismond-exposure-management",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Cybersecurity & external attack surface management MCP: OSINT app vetting, CISA KEV advisories, and non-destructive port verification.",
   "author": {
     "name": "AISMOND",
@@ -23,7 +23,7 @@
       "interface": {
         "displayName": "AISMOND Exposure Management",
         "shortDescription": "OSINT & exposure management",
-        "longDescription": "Cybersecurity and external attack surface management (EASM) MCP server combining OSINT threat intelligence, active port scanning, CVE disproof, and Shadow RMM/AI app vetting across 8 deterministic tools. Connect with an instant sandbox key for public app vetting and CVE advisory lookup, or authenticate with an AISMOND account API token for scoped fleet exposure, AI identity auditing, and non-destructive active port verification using dedicated EU cloud scanners. AISMOND processes only the identifiers and queries you explicitly submit and does not collect personal data beyond what is required to deliver the requested security results. EU-hosted by AISMOND (Romania, European Union).",
+        "longDescription": "Cybersecurity and external attack surface management (EASM) MCP server combining OSINT threat intelligence, active port scanning, CVE disproof, composite device/identity posture, CAASM coverage gaps, compliance readiness, and Shadow RMM/AI app vetting across 14 deterministic tools and 4 SOC playbook prompts. Connect with an instant sandbox key for public app vetting and CVE advisory lookup, or authenticate with an AISMOND account API token for scoped fleet exposure, human and AI identity auditing, and non-destructive active port verification using dedicated EU cloud scanners. AISMOND processes only the identifiers and queries you explicitly submit and does not collect personal data beyond what is required to deliver the requested security results. EU-hosted by AISMOND (Romania, European Union).",
         "developerName": "AISMOND",
         "category": "Security",
         "capabilities": [
